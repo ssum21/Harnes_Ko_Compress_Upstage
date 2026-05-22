@@ -1,0 +1,9 @@
+이번 프로젝트는 한국어 사용자가 영어 중심 AI Agent를 더 잘 활용하도록 돕는 Harness를 만드는 것이 목표다.
+핵심 기능은 한국어 입력 최적화, Context Compaction, 한국어 문서 Wiki/RAG, Agent 결과 한국어 요약, token 비교 리포트다.
+MVP에서는 완전한 자율 개발 Agent를 만들지 않고, Agent가 더 잘 작동하도록 입력과 context를 정제하는 CLI와 코드 구조를 만든다.
+한국어 요청은 Solar를 통해 영어 Agent-ready prompt로 변환한다.
+긴 회의록이나 에러 로그는 요구사항, 제약조건, 성공 기준, 테스트 기준을 보존하면서 compact context로 압축한다.
+PDF 문서는 Upstage Document Parse로 Markdown 형태로 변환하고, 작은 chunk 단위로 저장해 검색 가능한 KB로 만든다.
+시간이 부족하면 Vector DB는 제외하고 keyword search 기반 retrieval로 데모한다.
+평가에서는 원문 대비 compact context와 agent-ready prompt의 token 추정량, 요구사항 보존 여부, 답변 품질을 비교한다.
+데모에서는 한국어 요청 하나와 PDF 문서 하나를 준비해서 변환 전후를 보여준다.
